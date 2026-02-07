@@ -1,0 +1,20 @@
+{
+  "$schema": "https://railway.app/schema.json",
+  "name": "investment-tracker-api",
+  "description": "Backend API for Investment Tracker",
+  "build": {
+    "builder": "NIXPACKS",
+    "options": {
+      "buildCommand": "npm install"
+    }
+  },
+  "deploy": {
+    "startCommand": "node server/index.js",
+    "healthcheckPath": "/health",
+    "restartPolicy": "ON_FAILURE",
+    "restartLimit": 3
+  },
+  "env": {
+    "NODE_ENV": "production"
+  }
+}
